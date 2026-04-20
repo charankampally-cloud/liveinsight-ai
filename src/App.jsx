@@ -39,7 +39,7 @@ export default function LiveInsightAIPlatform() {
     status: "No file uploaded",
   });
 
-  const API_BASE = "http://127.0.0.1:8000";
+  const API_BASE = "https://liveinsight-backend.onrender.com";
 
   const sections = [
     {
